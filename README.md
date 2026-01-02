@@ -99,7 +99,7 @@ Checkout the `examples/` directory, where you will find a _jupyter notebook_ whi
 
 ## License
 
-This project is released under the MIT License (or adjust as appropriate).
+This project is released under the MIT License.
 See the `LICENSE` file for details. 
-This software is provided for research purposes only and comes without any
-guarantee of correctness or suitability for industrial use.
+All contributors are listed in `CONTIRBUTORS.md`.
+This software is provided for research purposes only and comes without any guarantee of correctness or suitability for industrial use.
